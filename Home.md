@@ -10,6 +10,3 @@ Um das Servlet zu verwenden, muss ein [Apache Tomcat](http://tomcat.apache.org/)
 Um das Servlet im Browser aufzurufen, wird bei einer lokalen Tomcat Installation mit dem Standard-Port folgende URL verwendet: _http://localhost:8080/antipattern/_. 
 
 ![Java Performance Anti-Pattern Servlet](https://www.qmethods.de/img/res/antipattern/antipattern-java-performance-servlet.png)
-
-### Kurzbeschreibung der Antipattern
-TODO
